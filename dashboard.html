@@ -1,0 +1,285 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="dashboard-box">
+
+        <!-- Sidebar -->
+
+        <div class="sidebar">
+
+            <h2>
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+                SecureShare
+
+            </h2>
+
+            <ul>
+
+                <li class="active">
+
+                    <i class="fa-solid fa-chart-line"></i>
+
+                    Dashboard
+
+                </li>
+
+                <li onclick="window.location.href='upload.html'">
+
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+
+                    Upload Files
+
+                </li>
+
+                <li>
+
+                    <i class="fa-solid fa-folder-open"></i>
+
+                    Manage Files
+
+                </li>
+
+                <li>
+
+                    <i class="fa-solid fa-users"></i>
+
+                    Manage Users
+
+                </li>
+
+                <li onclick="window.location.href='logs.html'">
+
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+
+                    Activity Logs
+
+                </li>
+
+                <li onclick="window.location.href='contact.html'">
+
+                    <i class="fa-solid fa-address-book"></i>
+
+                    Contact
+
+                </li>
+
+                <li onclick="logoutUser()">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    Logout
+
+                </li>
+
+            </ul>
+
+        </div>
+
+        <!-- Main Dashboard -->
+
+        <div class="dashboard-main">
+
+            <div class="topbar">
+
+                <input type="text"
+                    placeholder="Search documents...">
+
+                <div class="profile">
+
+                    <i class="fa-solid fa-bell"
+                        onclick="showNotification()"></i>
+
+                    <img src="https://i.pravatar.cc/40"
+                        alt="">
+
+                </div>
+
+            </div>
+
+            <br>
+
+            <h1>
+                Welcome Back, Admin
+            </h1>
+
+            <p>
+                Role : ADMIN
+            </p>
+
+            <p>
+                Monitor uploads, users and security activities.
+            </p>
+
+            <div class="dashboard-cards">
+
+                <div class="dash-card feature-card">
+
+                    <h3>Total Files</h3>
+
+                    <h2 class="counter"
+                        data-target="120">
+
+                        0
+
+                    </h2>
+
+                </div>
+
+                <div class="dash-card feature-card">
+
+                    <h3>Users Active</h3>
+
+                    <h2 class="counter"
+                        data-target="58">
+
+                        0
+
+                    </h2>
+
+                </div>
+
+                <div class="dash-card feature-card">
+
+                    <h3>Threats Blocked</h3>
+
+                    <h2 class="counter"
+                        data-target="17">
+
+                        0
+
+                    </h2>
+
+                </div>
+
+            </div>
+
+            <br><br>
+
+            <h2>Recent Uploaded Files</h2>
+
+            <br>
+
+            <table width="100%"
+                cellpadding="15">
+
+                <tr style="background:#1e293b;">
+
+                    <th>File Name</th>
+                    <th>Uploaded By</th>
+                    <th>Type</th>
+                    <th>Status</th>
+
+                </tr>
+
+                <tr>
+
+                    <td>Cyber Security Notes.pdf</td>
+                    <td>Faculty</td>
+                    <td>PDF</td>
+                    <td style="color:lightgreen;">
+                        Secured
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>DBMS Assignment.docx</td>
+                    <td>Faculty</td>
+                    <td>DOCX</td>
+                    <td style="color:lightgreen;">
+                        Secured
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Network Lab Manual.pdf</td>
+                    <td>Faculty</td>
+                    <td>PDF</td>
+                    <td style="color:orange;">
+                        Scanning
+                    </td>
+
+                </tr>
+
+            </table>
+
+            <br><br>
+
+            <h2>Recent Activities</h2>
+
+            <br>
+
+            <div class="dashboard-cards">
+
+                <div class="dash-card feature-card">
+
+                    <h3>Faculty Upload</h3>
+
+                    <p>
+                        CN Notes uploaded successfully.
+                    </p>
+
+                </div>
+
+                <div class="dash-card feature-card">
+
+                    <h3>Student Download</h3>
+
+                    <p>
+                        DBMS Assignment downloaded.
+                    </p>
+
+                </div>
+
+                <div class="dash-card feature-card">
+
+                    <h3>Security Check</h3>
+
+                    <p>
+                        No suspicious activity detected.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div id="notification">
+
+        Security Alert Checked Successfully
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+```

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Login</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="hero">
+
+        <div class="glass-card">
+
+            <h2>Secure Login</h2>
+
+            <br>
+
+            <form onsubmit="loginUser(event)">
+
+    <select id="role"
+        required
+        style="width:100%;
+        padding:15px;
+        border-radius:10px;">
+
+        <option value="">
+            Login As
+        </option>
+
+        <option value="student">
+            Student
+        </option>
+
+        <option value="faculty">
+            Faculty
+        </option>
+
+    </select>
+
+    <br><br>
+
+    <input type="email"
+        id="email"
+        placeholder="Enter Email"
+        required>
+
+                <br><br>
+
+                <input type="password"
+                    id="password"
+                    placeholder="Enter Password"
+                    required>
+
+                <br><br>
+
+                <button class="primary-btn">
+                    Login
+                </button>
+
+                <br><br>
+
+                <p id="message"></p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

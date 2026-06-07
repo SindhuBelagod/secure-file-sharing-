@@ -1,0 +1,335 @@
+<!-- ========================================= -->
+<!-- index.html -->
+<!-- ========================================= -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SecureShare</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ========================================= -->
+    <!-- Navbar -->
+    <!-- ========================================= -->
+
+    <nav>
+
+        <div class="logo">
+
+            <i class="fa-solid fa-shield-halved"></i>
+            SecureShare
+
+        </div>
+
+        <ul id="nav-links">
+
+           <li><a href="index.html">Home</a></li>
+           <li><a href="login.html">Login</a></li>
+           <li><a href="register.html">Register</a></li>
+           <li><a href="dashboard.html">Dashboard</a></li>
+           <li><a href="logs.html">Logs</a></li>
+           <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+
+        <div class="nav-buttons">
+
+            <button id="theme-toggle">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+            <button id="menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ========================================= -->
+    <!-- Hero Section -->
+    <!-- ========================================= -->
+
+    <section class="hero">
+
+        <div class="hero-left">
+
+            <h1>
+                Secure File Sharing
+                System
+            </h1>
+
+            <p>
+                A secure and efficient platform for sharing department documents
+                among authorized users.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="login.html">
+
+                <button class="primary-btn">
+                   Get Started
+                </button>
+
+</a>
+
+                <a href="upload.html">
+
+                <button class="secondary-btn">
+                 Upload Files
+                </button>
+
+</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="hero-right">
+
+            <div class="glass-card">
+
+                <i class="fa-solid fa-lock"></i>
+
+                <h3>Protected Access</h3>
+
+                <p>
+                    Advanced authentication and encrypted file storage.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ========================================= -->
+    <!-- Features -->
+    <!-- ========================================= -->
+
+    <section class="features">
+
+        <h2>Security Features</h2>
+
+        <div class="feature-container">
+
+            <div class="feature-card">
+
+                <i class="fa-solid fa-user-shield"></i>
+
+                <h3>Secure Login</h3>
+
+                <p>
+                    Access control for authorized department users.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <i class="fa-solid fa-file-shield"></i>
+
+                <h3>Encrypted Files</h3>
+
+                <p>
+                    Secure document storage with encryption.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <i class="fa-solid fa-chart-line"></i>
+
+                <h3>Activity Monitoring</h3>
+
+                <p>
+                    Track uploads, downloads and user activities.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ========================================= -->
+    <!-- Statistics -->
+    <!-- ========================================= -->
+
+    <section class="stats">
+
+        <div class="stat-card">
+
+            <h2 class="counter" data-target="1250">0</h2>
+
+            <p>Files Protected</p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h2 class="counter" data-target="350">0</h2>
+
+            <p>Authorized Users</p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h2 class="counter" data-target="98">0</h2>
+
+            <p>Threats Blocked</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ========================================= -->
+    <!-- Dashboard Preview -->
+    <!-- ========================================= -->
+
+    <section class="dashboard-preview">
+
+        <h2>Dashboard Preview</h2>
+
+        <div class="dashboard-box">
+
+
+            <!-- Sidebar -->
+
+            <div class="sidebar">
+
+                <h3>SecureShare</h3>
+
+                <ul>
+
+                    <li class="active">Dashboard</li>
+                    <li>Upload Files</li>
+                    <li>Manage Files</li>
+                    <li>Activity Logs</li>
+                    <li>Settings</li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- Dashboard Main -->
+
+            <div class="dashboard-main">
+
+                <div class="topbar">
+
+                    <input type="text"
+                        id="search"
+                        placeholder="Search documents..."
+                        onkeyup="searchFiles()">
+
+                    <div class="profile">
+
+                        <i class="fa-solid fa-bell"></i>
+
+                        <img src="https://i.pravatar.cc/40"
+                            alt="">
+
+                    </div>
+
+                </div>
+
+
+                <div class="dashboard-cards">
+
+                    <div class="dash-card feature-card">
+
+                        <h3>Total Files</h3>
+
+                        <p>120</p>
+
+                    </div>
+
+                    <div class="dash-card feature-card">
+
+                        <h3>Uploads Today</h3>
+
+                        <p>14</p>
+
+                    </div>
+
+                    <div class="dash-card feature-card">
+
+                        <h3>Security Alerts</h3>
+
+                        <p>2</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ========================================= -->
+    <!-- Footer -->
+    <!-- ========================================= -->
+
+    <footer>
+
+        <p>
+            © 2026 SecureShare | Ethical Hacking Project
+        </p>
+
+    </footer>
+
+
+    <!-- Notification -->
+
+    <div id="notification">
+
+        Secure upload completed successfully.
+
+    </div>
+
+
+    <!-- Loader -->
+
+    <div id="loader"></div>
+
+
+    <!-- JS -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,277 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Faculty Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="dashboard-box">
+
+        <!-- Sidebar -->
+
+        <div class="sidebar">
+
+            <h2>
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+                SecureShare
+
+            </h2>
+
+            <ul>
+
+                <li class="active">
+
+                    <i class="fa-solid fa-chart-line"></i>
+
+                    Dashboard
+
+                </li>
+
+                <li onclick="window.location.href='upload.html'">
+
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+
+                    Upload Files
+
+                </li>
+
+                <li>
+
+                    <i class="fa-solid fa-folder-open"></i>
+
+                    Manage Files
+
+                </li>
+
+                <li onclick="window.location.href='logs.html'">
+
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+
+                    Activity Logs
+
+                </li>
+
+                <li onclick="window.location.href='contact.html'">
+
+                    <i class="fa-solid fa-address-book"></i>
+
+                    Contact
+
+                </li>
+
+                <li onclick="logoutUser()">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    Logout
+
+                </li>
+
+            </ul>
+
+        </div>
+
+        <!-- Main Dashboard -->
+
+        <div class="dashboard-main">
+
+            <div class="topbar">
+
+                <input type="text"
+                    placeholder="Search documents...">
+
+                <div class="profile">
+
+                    <i class="fa-solid fa-bell"
+                        onclick="showNotification()"></i>
+
+                    <img src="https://i.pravatar.cc/40"
+                        alt="">
+
+                </div>
+
+            </div>
+
+            <br>
+
+            <h1>
+                Welcome Back, Faculty
+            </h1>
+
+            <p>
+                Role : FACULTY
+            </p>
+
+            <p>
+                Upload and manage department documents securely.
+            </p>
+
+            <div class="dashboard-cards">
+
+                <div class="dash-card feature-card">
+
+                    <h3>Total Uploads</h3>
+
+                    <h2 class="counter"
+                        data-target="85">
+
+                        0
+
+                    </h2>
+
+                </div>
+
+                <div class="dash-card feature-card">
+
+                    <h3>Today's Uploads</h3>
+
+                    <h2 class="counter"
+                        data-target="12">
+
+                        0
+
+                    </h2>
+
+                </div>
+
+                <div class="dash-card feature-card">
+
+                    <h3>Shared Files</h3>
+
+                    <h2 class="counter"
+                        data-target="47">
+
+                        0
+
+                    </h2>
+
+                </div>
+
+            </div>
+
+            <br><br>
+
+            <h2>My Uploaded Files</h2>
+
+            <br>
+
+            <table width="100%"
+                cellpadding="15">
+
+                <tr style="background:#1e293b;">
+
+                    <th>File Name</th>
+                    <th>Category</th>
+                    <th>Date</th>
+                    <th>Status</th>
+
+                </tr>
+
+                <tr>
+
+                    <td>Cyber Security Notes.pdf</td>
+                    <td>Notes</td>
+                    <td>05 June 2026</td>
+                    <td style="color:lightgreen;">
+                        Uploaded
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>DBMS Assignment.pdf</td>
+                    <td>Assignment</td>
+                    <td>04 June 2026</td>
+                    <td style="color:lightgreen;">
+                        Uploaded
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Network Lab Manual.docx</td>
+                    <td>Lab Manual</td>
+                    <td>03 June 2026</td>
+                    <td style="color:orange;">
+                        Reviewing
+                    </td>
+
+                </tr>
+
+            </table>
+
+            <br><br>
+
+            <h2>Recent Faculty Activities</h2>
+
+            <br>
+
+            <div class="dashboard-cards">
+
+                <div class="dash-card feature-card">
+
+                    <h3>File Uploaded</h3>
+
+                    <p>
+                        Cyber Security Unit-5 Notes uploaded.
+                    </p>
+
+                </div>
+
+                <div class="dash-card feature-card">
+
+                    <h3>Assignment Added</h3>
+
+                    <p>
+                        DBMS Assignment-3 shared with students.
+                    </p>
+
+                </div>
+
+                <div class="dash-card feature-card">
+
+                    <h3>Lab Manual Updated</h3>
+
+                    <p>
+                        Computer Networks Lab Manual revised.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div id="notification">
+
+        File Uploaded Successfully
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+```

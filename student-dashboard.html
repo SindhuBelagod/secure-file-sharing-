@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Student Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="dashboard-box">
+
+        <!-- Sidebar -->
+
+        <div class="sidebar">
+
+            <h2>
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+                SecureShare
+
+            </h2>
+
+            <ul>
+
+                <li class="active">
+
+                    <i class="fa-solid fa-chart-line"></i>
+
+                    Dashboard
+
+                </li>
+
+                <li>
+
+                    <i class="fa-solid fa-book"></i>
+
+                    Study Materials
+
+                </li>
+
+                <li>
+
+                    <i class="fa-solid fa-file-arrow-down"></i>
+
+                    Downloads
+
+                </li>
+
+                <li onclick="window.location.href='contact.html'">
+
+                    <i class="fa-solid fa-address-book"></i>
+
+                    Contact
+
+                </li>
+
+                <li onclick="logoutUser()">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    Logout
+
+                </li>
+
+            </ul>
+
+        </div>
+
+        <!-- Main Content -->
+
+        <div class="dashboard-main">
+
+            <h1>
+                Welcome Back, Student
+            </h1>
+
+            <p>
+                Role : STUDENT
+            </p>
+
+            <p>
+                Access and download department resources securely.
+            </p>
+
+            <br>
+
+            <!-- Statistics -->
+
+            <div class="dashboard-cards">
+
+                <div class="dash-card feature-card">
+
+                    <h3>Available Files</h3>
+
+                    <h2>120</h2>
+
+                </div>
+
+                <div class="dash-card feature-card">
+
+                    <h3>Downloads</h3>
+
+                    <h2>35</h2>
+
+                </div>
+
+                <div class="dash-card feature-card">
+
+                    <h3>Departments</h3>
+
+                    <h2>8</h2>
+
+                </div>
+
+            </div>
+
+            <br><br>
+
+            <!-- Documents Table -->
+
+            <h2>Available Documents</h2>
+
+            <br>
+
+            <table width="100%" cellpadding="15">
+
+                <tr style="background:#1e293b;">
+
+                    <th>File Name</th>
+                    <th>Category</th>
+                    <th>Type</th>
+                    <th>Download</th>
+
+                </tr>
+
+                <tr>
+
+                    <td>Cyber Security Notes</td>
+                    <td>Notes</td>
+                    <td>PDF</td>
+
+                    <td>
+
+                        <button class="primary-btn">
+                            Download
+                        </button>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Computer Networks Lab</td>
+                    <td>Lab Manual</td>
+                    <td>DOCX</td>
+
+                    <td>
+
+                        <button class="primary-btn">
+                            Download
+                        </button>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Operating Systems Assignment</td>
+                    <td>Assignment</td>
+                    <td>PDF</td>
+
+                    <td>
+
+                        <button class="primary-btn">
+                            Download
+                        </button>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>DBMS Question Bank</td>
+                    <td>Question Bank</td>
+                    <td>PDF</td>
+
+                    <td>
+
+                        <button class="primary-btn">
+                            Download
+                        </button>
+
+                    </td>
+
+                </tr>
+
+            </table>
+
+            <br><br>
+
+            <!-- Recent Updates -->
+
+            <h2>Recent Updates</h2>
+
+            <br>
+
+            <div class="dashboard-cards">
+
+                <div class="dash-card feature-card">
+
+                    <h3>New Notes Uploaded</h3>
+
+                    <p>
+                        Cyber Security Unit 5 Notes added by Faculty.
+                    </p>
+
+                </div>
+
+                <div class="dash-card feature-card">
+
+                    <h3>Assignment Added</h3>
+
+                    <p>
+                        DBMS Assignment 3 uploaded.
+                    </p>
+
+                </div>
+
+                <div class="dash-card feature-card">
+
+                    <h3>Lab Manual Updated</h3>
+
+                    <p>
+                        Computer Networks Lab Manual revised.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

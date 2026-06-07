@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Contact</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="hero">
+
+        <div class="glass-card">
+
+            <h2>Contact Us</h2>
+
+            <br>
+
+            <form onsubmit="contactForm(event)">
+
+                <input type="text"
+                    placeholder="Enter Name"
+                    required>
+
+                <br><br>
+
+                <input type="email"
+                    placeholder="Enter Email"
+                    required>
+
+                <br><br>
+
+                <textarea
+                    placeholder="Enter Message"
+                    rows="5"
+                    style="width:100%;
+                    padding:15px;
+                    border-radius:10px;"></textarea>
+
+                <br><br>
+
+                <button class="primary-btn">
+                    Send Message
+                </button>
+
+                <br><br>
+
+                <p id="contact-message"></p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
